@@ -1,0 +1,344 @@
+[
+{
+"Img": 0,
+"Counts": [
+false,
+false,
+false,
+true
+],
+"Filler": false,
+"Parks": [
+1,
+2,
+2,
+2,
+0,
+3,
+2
+]
+},
+{
+"Img": 1,
+"Counts": [
+true,
+true,
+true,
+true
+],
+"Filler": true,
+"Parks": [
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"Img": 2,
+"Counts": [
+true,
+false,
+false,
+false
+],
+"Filler": false,
+"Parks": [
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"Img": 3,
+"Counts": [
+false,
+false,
+false,
+true
+],
+"Filler": false,
+"Parks": [
+3,
+3,
+0,
+2,
+2,
+1,
+1
+]
+},
+{
+"Img": 4,
+"Counts": [
+false,
+true,
+false,
+false
+],
+"Filler": false,
+"Parks": [
+2,
+0,
+2,
+2,
+0,
+2,
+2
+]
+},
+{
+"Img": 5,
+"Counts": [
+false,
+false,
+false,
+true
+],
+"Filler": false,
+"Parks": [
+1,
+1,
+1,
+3,
+3,
+0,
+1
+]
+},
+{
+"Img": 6,
+"Counts": [
+false,
+false,
+false,
+true
+],
+"Filler": false,
+"Parks": [
+3,
+0,
+3,
+3,
+1,
+2,
+2
+]
+},
+{
+"Img": 7,
+"Counts": [
+false,
+true,
+false,
+false
+],
+"Filler": false,
+"Parks": [
+0,
+2,
+2,
+0,
+2,
+2,
+0
+]
+},
+{
+"Img": 8,
+"Counts": [
+false,
+false,
+true,
+false
+],
+"Filler": false,
+"Parks": [
+1,
+2,
+2,
+0,
+1,
+1,
+2
+]
+},
+{
+"Img": 9,
+"Counts": [
+true,
+false,
+false,
+false
+],
+"Filler": false,
+"Parks": [
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"Img": 10,
+"Counts": [
+true,
+true,
+true,
+true
+],
+"Filler": true,
+"Parks": [
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+{
+"Img": 11,
+"Counts": [
+false,
+false,
+true,
+false
+],
+"Filler": false,
+"Parks": [
+2,
+0,
+2,
+2,
+2,
+1,
+1
+]
+},
+{
+"Img": 12,
+"Counts": [
+false,
+true,
+false,
+false
+],
+"Filler": false,
+"Parks": [
+2,
+2,
+0,
+2,
+2,
+0,
+2
+]
+},
+{
+"Img": 13,
+"Counts": [
+false,
+false,
+false,
+true
+],
+"Filler": false,
+"Parks": [
+0,
+1,
+2,
+1,
+1,
+1,
+3
+]
+},
+{
+"Img": 14,
+"Counts": [
+false,
+false,
+true,
+false
+],
+"Filler": false,
+"Parks": [
+1,
+1,
+0,
+1,
+1,
+0,
+1
+]
+},
+{
+"Img": 15,
+"Counts": [
+false,
+false,
+false,
+true
+],
+"Filler": false,
+"Parks": [
+2,
+3,
+3,
+0,
+3,
+3,
+3
+]
+},
+{
+"Img": 16,
+"Counts": [
+false,
+false,
+true,
+true
+],
+"Filler": false,
+"Parks": [
+2,
+2,
+1,
+1,
+2,
+2,
+0
+]
+},
+{
+"Img": 17,
+"Counts": [
+false,
+false,
+true,
+false
+],
+"Filler": false,
+"Parks": [
+0,
+1,
+1,
+2,
+0,
+2,
+2
+]
+}
+]

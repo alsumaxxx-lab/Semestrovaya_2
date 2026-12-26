@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>disable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Client/Client.csproj" ReferenceOutputAssembly="false" SkipGetTargetFrameworkProperties="true" />
+  </ItemGroup>
+  <ItemGroup><Compile Include="../Protocol.cs" /><None Include="../cards.json" Link="cards.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../schedules.json" Link="schedules.json" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+</Project>
